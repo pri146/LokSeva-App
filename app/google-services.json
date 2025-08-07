@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "913399950060",
+    "project_id": "lokseva-app-19e4b",
+    "storage_bucket": "lokseva-app-19e4b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:913399950060:android:725c2b08912452d2b2d3c9",
+        "android_client_info": {
+          "package_name": "com.view.loksevaapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCBPlHHoht3E-GjUhIj7b6zlksLdHLWLt4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
